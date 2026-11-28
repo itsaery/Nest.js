@@ -2,7 +2,10 @@ import { Controller, Get, StreamableFile } from '@nestjs/common';
 import { Observable } from 'rxjs';
 import { AppService } from './app.service.js';
 import { NonFile } from './non-file.js';
-
+/**
+ * Controlador encargado de exponer endpoints para demostrar
+ * diferentes formas de entregar archivos y flujos de datos HTTP.
+ */
 @Controller()
 export class AppController {
   constructor(private readonly appService: AppService) {}
